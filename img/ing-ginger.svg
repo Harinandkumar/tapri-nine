@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="A ginger root with a sprout and a cut slice">
+  <circle cx="100" cy="104" r="74" fill="#E7A63C"/>
+  <ellipse cx="100" cy="166" rx="56" ry="6" fill="#0B3B3A" opacity=".14"/>
+  <g stroke="#0B3B3A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- sprout -->
+    <path d="M104 92 q-2 -22 10 -34" fill="none" stroke="#3E7A57" stroke-width="4"/>
+    <path d="M114 58 q16 -2 22 10 q-16 8 -22 -10 z" fill="#3E7A57"/>
+    <!-- root -->
+    <path d="M38 128 C36 110 50 98 64 102 C66 88 84 84 94 96 C100 82 120 82 126 94 C138 88 154 98 154 116 C154 132 140 144 124 142 C118 154 98 156 90 146 C76 156 56 152 52 140 C44 142 38 136 38 128 Z" fill="#EFDCBC"/>
+    <path d="M62 106 q6 10 1 20" fill="none" stroke-width="3" opacity=".45"/>
+    <path d="M102 98 q7 10 2 22" fill="none" stroke-width="3" opacity=".45"/>
+    <path d="M70 138 q16 6 32 0" fill="none" stroke-width="3" opacity=".45"/>
+    <!-- cut slice -->
+    <g transform="translate(156 62) rotate(-24)">
+      <ellipse cx="0" cy="0" rx="24" ry="17" fill="#F7EAD3"/>
+      <ellipse cx="0" cy="0" rx="14" ry="9" fill="#EFDCBC"/>
+      <ellipse cx="0" cy="0" rx="4" ry="2.6" fill="#E7A63C" stroke-width="3"/>
+    </g>
+  </g>
+</svg>
