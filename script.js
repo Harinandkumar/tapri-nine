@@ -161,3 +161,80 @@
 
   render();
 })();
+
+/* ---------- scroll-scrubbed process film ---------- */
+
+(function () {
+  "use strict";
+
+  var section = document.querySelector(".process");
+  var video = document.getElementById("scrub");
+  if (!section || !video) return;
+
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var duration = 0;
+  var target = 0;
+  var scrubbing = false;
+  var ticking = false;
+
+  function progress() {
+    var rect = section.getBoundingClientRect();
+    var span = section.offsetHeight - window.innerHeight;
+    if (span <= 0) return 0;
+    var p = -rect.top / span;
+    return p < 0 ? 0 : p > 1 ? 1 : p;
+  }
+
+  function paint() {
+    ticking = false;
+    if (!scrubbing || !duration) return;
+    // one seek at a time; skip while the decoder is still catching up
+    if (!video.seeking && Math.abs(video.currentTime - target) > 0.016) {
+      try {
+        video.currentTime = target;
+      } catch (e) {}
+    }
+  }
+
+  function onScroll() {
+    if (!scrubbing) return;
+    target = progress() * duration;
+    if (!ticking) {
+      ticking = true;
+      requestAnimationFrame(paint);
+    }
+  }
+
+  function enable() {
+    if (scrubbing || reduceMotion) return;
+    duration = video.duration || 0;
+    if (!duration || !isFinite(duration)) return;
+    scrubbing = true;
+    target = progress() * duration;
+    try {
+      video.currentTime = target;
+    } catch (e) {}
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll, { passive: true });
+  }
+
+  // only reveal the film once it can actually show a frame after a seek
+  video.addEventListener("seeked", function () {
+    video.classList.add("is-live");
+  });
+  video.addEventListener("loadedmetadata", enable);
+  if (video.readyState >= 1) enable();
+
+  // if seeking never produces a frame (old browser, blocked media), the poster
+  // image underneath stays visible and the page still looks right
+  setTimeout(function () {
+    if (!video.classList.contains("is-live")) {
+      video.removeAttribute("src");
+      video.style.display = "none";
+    }
+  }, 6000);
+
+  video.addEventListener("error", function () {
+    video.style.display = "none";
+  });
+})();
