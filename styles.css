@@ -724,9 +724,7 @@ h1,h2,h3{margin:0}
   max-width:520px;
   opacity:1;
   will-change:opacity;
-  background:rgba(247,234,211,.95);
-  backdrop-filter:blur(8px);
-  -webkit-backdrop-filter:blur(8px);
+  background:rgba(247,234,211,.97);
   border:2px solid var(--teal);
   border-radius:16px;
   box-shadow:8px 8px 0 rgba(6,42,41,.55);
