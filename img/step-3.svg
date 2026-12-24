@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" width="480" height="400" role="img" aria-label="Tea poured from a jug at arm's length into a glass">
+  <circle cx="244" cy="194" r="158" fill="#F7EAD3"/>
+  <circle cx="244" cy="190" r="142" fill="#E7A63C"/>
+  <ellipse cx="230" cy="374" rx="150" ry="9" fill="#0B3B3A" opacity=".14"/>
+  <g stroke="#0B3B3A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- jug, tipped -->
+    <path d="M352 76 L432 118 L396 208 Q392 220 360 208 L316 190 Q304 184 308 170 L336 84 Q340 72 352 76 Z" fill="#EFDCBC"/>
+    <path d="M352 76 L308 170" stroke-width="5"/>
+    <path d="M308 170 L262 156 L268 178 L316 190" fill="#EFDCBC"/>
+    <path d="M346 92 L318 176" stroke="#0B3B3A" stroke-width="3" opacity=".28"/>
+    <path d="M432 118 q36 16 20 52 q-10 24 -38 22" fill="none" stroke-width="8"/>
+
+    <!-- pour -->
+    <path d="M266 158 C258 214 214 236 196 286 L172 282 C192 228 232 206 240 156 Z" fill="#C0242C"/>
+    <path d="M262 168 C254 212 216 234 196 278" fill="none" stroke="#F7EAD3" stroke-width="4" opacity=".45"/>
+
+    <!-- glass -->
+    <path d="M144 288 h64 l-8 74 q-1 12 -24 12 q-23 0 -24 -12 z" fill="#FFF6E4"/>
+    <path d="M148 314 h56 l-6 46 q-1 10 -22 10 q-21 0 -22 -10 z" fill="#E7A63C" stroke="none"/>
+    <path d="M149 322 h54" stroke="#C0242C" stroke-width="3" opacity=".5"/>
+    <ellipse cx="176" cy="288" rx="32" ry="9" fill="#F7EAD3"/>
+    <path d="M156 300 v40" stroke="#FFF6E4" stroke-width="5" opacity=".85"/>
+
+    <!-- splash -->
+    <circle cx="132" cy="292" r="5" fill="#C0242C" stroke-width="3"/>
+    <circle cx="222" cy="296" r="4" fill="#C0242C" stroke-width="3"/>
+    <circle cx="118" cy="312" r="3.5" fill="#C0242C" stroke-width="3"/>
+
+    <!-- steam -->
+    <path d="M232 268 q-12 -14 0 -28 q12 -14 0 -26" fill="none" stroke-width="4" opacity=".75"/>
+
+    <!-- counter -->
+    <path d="M74 374 h352" stroke-width="6"/>
+  </g>
+</svg>
