@@ -238,3 +238,41 @@
     video.style.display = "none";
   });
 })();
+
+/* ---------- process cards: only the card in focus is solid ---------- */
+
+(function () {
+  "use strict";
+
+  var cards = Array.prototype.slice.call(document.querySelectorAll(".step-card"));
+  if (!cards.length) return;
+
+  var ticking = false;
+
+  function update() {
+    ticking = false;
+    var vh = window.innerHeight || 800;
+    var centre = vh / 2;
+    var falloff = vh * 0.62;
+    cards.forEach(function (card) {
+      var r = card.getBoundingClientRect();
+      var d = Math.abs(r.top + r.height / 2 - centre);
+      var o = 1 - d / falloff;
+      o = o < 0 ? 0 : o > 1 ? 1 : o;
+      // ease so the card settles quickly instead of hovering half-faded
+      o = o * o * (3 - 2 * o);
+      card.style.opacity = o.toFixed(3);
+    });
+  }
+
+  function onScroll() {
+    if (!ticking) {
+      ticking = true;
+      requestAnimationFrame(update);
+    }
+  }
+
+  window.addEventListener("scroll", onScroll, { passive: true });
+  window.addEventListener("resize", onScroll, { passive: true });
+  update();
+})();
