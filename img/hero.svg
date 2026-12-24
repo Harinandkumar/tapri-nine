@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" width="640" height="520" role="img" aria-label="A chai glass on a tapri counter with a kettle on a stove and a stack of glasses">
+  <g stroke="#0B3B3A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- backdrop shapes -->
+    <circle cx="330" cy="212" r="158" fill="#E7A63C" stroke="none"/>
+    <circle cx="524" cy="92" r="34" fill="#C0242C" stroke="none"/>
+    <path d="M78 168 q26 -14 44 -42" fill="none" stroke="#3E7A57" stroke-width="4"/>
+    <path d="M100 150 q22 -2 34 -20 q-24 -6 -34 20 z" fill="#3E7A57" stroke="#0B3B3A" stroke-width="3.5"/>
+    <path d="M92 160 q-20 -4 -30 -22 q22 -2 30 22 z" fill="#3E7A57" stroke="#0B3B3A" stroke-width="3.5"/>
+
+    <!-- steam -->
+    <path d="M322 236 q-12 -14 0 -28 q12 -14 0 -28" fill="none" stroke-width="4" opacity=".75"/>
+    <path d="M344 240 q-12 -14 0 -28 q12 -14 0 -28" fill="none" stroke-width="4" opacity=".75"/>
+
+    <!-- glass of chai -->
+    <path d="M306 250 h48 l-6 128 q-1 12 -18 12 q-17 0 -18 -12 z" fill="#FFF6E4"/>
+    <path d="M309 276 h42 l-4 100 q-1 10 -17 10 q-16 0 -17 -10 z" fill="#E7A63C" stroke="none"/>
+    <path d="M309 276 q11 5 21 5 q10 0 21 -5 l-0.5 10 q-11 5 -20.5 5 q-10 0 -21 -5 z" fill="#FFF6E4" stroke="none"/>
+    <ellipse cx="330" cy="250" rx="24" ry="7" fill="#F7EAD3"/>
+    <path d="M314 268 v46" stroke="#FFF6E4" stroke-width="5" opacity=".85"/>
+    <path d="M354 300 l-3 74" stroke="#0B3B3A" stroke-width="3" opacity=".25"/>
+
+    <!-- kettle -->
+    <path d="M138 252 c0 -40 88 -40 88 0" fill="none" stroke-width="8"/>
+    <path d="M120 296 c0 -56 30 -74 62 -74 c32 0 62 18 62 74 c0 34 -30 48 -62 48 c-32 0 -62 -14 -62 -48 z" fill="#C0242C"/>
+    <path d="M132 288 c4 -44 26 -58 50 -58 c24 0 46 14 50 58" fill="none" stroke="#F7EAD3" stroke-width="4" opacity=".5"/>
+    <path d="M236 262 l50 -34 l10 16 l-52 32 z" fill="#C0242C"/>
+    <path d="M286 228 l10 16" stroke-width="4"/>
+    <ellipse cx="182" cy="222" rx="26" ry="8" fill="#E7A63C"/>
+    <circle cx="182" cy="206" r="7" fill="#F7EAD3"/>
+    <path d="M300 214 q-10 -12 0 -24 q10 -12 0 -22" fill="none" stroke-width="4" opacity=".7"/>
+
+    <!-- burner flames -->
+    <path d="M148 336 q-10 -14 2 -24 q2 12 10 14 q-2 -14 8 -18 q4 16 6 28 z" fill="#E7A63C"/>
+    <path d="M204 336 q-10 -14 2 -24 q2 12 10 14 q-2 -14 8 -18 q4 16 6 28 z" fill="#E7A63C"/>
+    <path d="M176 338 q-9 -12 2 -20 q2 10 8 12 q-1 -12 7 -16 q4 14 5 24 z" fill="#C0242C" stroke="none"/>
+
+    <!-- stove -->
+    <rect x="110" y="342" width="144" height="50" rx="5" fill="#EFDCBC"/>
+    <circle cx="182" cy="370" r="8" fill="#C0242C" stroke-width="3.5"/>
+
+    <!-- stack of glasses, right -->
+    <path d="M474 316 h34 l-4 72 q-1 8 -13 8 q-12 0 -13 -8 z" fill="#FFF6E4"/>
+    <path d="M514 306 h32 l-4 82 q-1 8 -12 8 q-11 0 -12 -8 z" fill="#FFF6E4"/>
+    <path d="M517 330 h26 l-3 58 q-1 7 -10 7 q-9 0 -10 -7 z" fill="#E7A63C" stroke="none"/>
+    <path d="M548 322 h30 l-4 66 q-1 8 -11 8 q-10 0 -11 -8 z" fill="#FFF6E4"/>
+    <ellipse cx="489" cy="316" rx="17" ry="5" fill="#F7EAD3"/>
+    <ellipse cx="530" cy="306" rx="16" ry="5" fill="#F7EAD3"/>
+    <ellipse cx="563" cy="322" rx="15" ry="5" fill="#F7EAD3"/>
+
+    <!-- counter -->
+    <rect x="18" y="392" width="604" height="18" rx="3" fill="#0B3B3A"/>
+    <rect x="34" y="410" width="572" height="110" fill="#EFDCBC"/>
+    <path d="M34 410 h96 v96 q-24 8 -48 0 q-24 -8 -48 0 z" fill="#C0242C" stroke="none"/>
+    <path d="M34 410 h96 v96" fill="none" stroke-width="4"/>
+    <path d="M52 438 h60 M52 468 h60" stroke="#F7EAD3" stroke-width="3" opacity=".45"/>
+  </g>
+</svg>
