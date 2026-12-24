@@ -253,15 +253,17 @@
     ticking = false;
     var vh = window.innerHeight || 800;
     var centre = vh / 2;
-    var falloff = vh * 0.38;
+    // solid through most of the scroll, then a quick hand-off:
+    // fully opaque while the card centre is within 0.40vh of the screen centre,
+    // gone by 0.50vh, so two cards can never be on screen together
+    var solid = vh * 0.4;
+    var gone = vh * 0.5;
     cards.forEach(function (card) {
       var r = card.getBoundingClientRect();
       var d = Math.abs(r.top + r.height / 2 - centre);
-      var o = 1 - d / falloff;
+      var o = (gone - d) / (gone - solid);
       o = o < 0 ? 0 : o > 1 ? 1 : o;
-      // ease so the card settles quickly instead of hovering half-faded
       o = o * o * (3 - 2 * o);
-      if (o < 0.02) o = 0;
       card.style.opacity = o.toFixed(3);
     });
   }
