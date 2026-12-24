@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" width="420" height="300" role="img" aria-label="Two glasses of chai side by side">
+  <circle cx="210" cy="132" r="112" fill="#F7EAD3" opacity=".55"/>
+  <ellipse cx="210" cy="264" rx="120" ry="9" fill="#062A29" opacity=".2"/>
+  <g stroke="#0B3B3A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- steam -->
+    <path d="M158 96 q-12 -14 0 -28 q12 -14 0 -26" fill="none" stroke-width="4" opacity=".8"/>
+    <path d="M262 104 q-12 -14 0 -28 q12 -14 0 -26" fill="none" stroke-width="4" opacity=".8"/>
+
+    <!-- first glass -->
+    <path d="M134 112 h48 l-5 138 q-1 12 -19 12 q-18 0 -19 -12 z" fill="#FFF6E4"/>
+    <path d="M137 158 h42 l-4 90 q-1 10 -17 10 q-16 0 -17 -10 z" fill="#E7A63C" stroke="none"/>
+    <path d="M138 168 h40" stroke="#C0242C" stroke-width="3" opacity=".5"/>
+    <ellipse cx="158" cy="112" rx="24" ry="7" fill="#F7EAD3"/>
+
+    <!-- second glass -->
+    <path d="M238 124 h50 l-5 126 q-1 12 -20 12 q-19 0 -20 -12 z" fill="#FFF6E4"/>
+    <path d="M241 168 h44 l-4 80 q-1 10 -18 10 q-17 0 -18 -10 z" fill="#E7A63C" stroke="none"/>
+    <path d="M242 178 h42" stroke="#C0242C" stroke-width="3" opacity=".5"/>
+    <ellipse cx="263" cy="124" rx="25" ry="7" fill="#F7EAD3"/>
+
+    <!-- counter line -->
+    <path d="M62 262 h296" stroke-width="5"/>
+  </g>
+</svg>
