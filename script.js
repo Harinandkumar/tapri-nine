@@ -253,15 +253,28 @@
     ticking = false;
     var vh = window.innerHeight || 800;
     var centre = vh / 2;
-    // solid through most of the scroll, then a quick hand-off:
-    // fully opaque while the card centre is within 0.40vh of the screen centre,
-    // gone by 0.50vh, so two cards can never be on screen together
-    var solid = vh * 0.4;
+    // only the card nearest the middle of the screen can be visible: it stays
+    // solid until 0.34vh away and is gone by 0.5vh, which is exactly where the
+    // next card takes over, so two cards never share the screen
+    var solid = vh * 0.34;
     var gone = vh * 0.5;
-    cards.forEach(function (card) {
+
+    var dists = cards.map(function (card) {
       var r = card.getBoundingClientRect();
-      var d = Math.abs(r.top + r.height / 2 - centre);
-      var o = (gone - d) / (gone - solid);
+      return Math.abs(r.top + r.height / 2 - centre);
+    });
+
+    var best = 0;
+    for (var i = 1; i < dists.length; i++) {
+      if (dists[i] < dists[best]) best = i;
+    }
+
+    cards.forEach(function (card, i) {
+      if (i !== best) {
+        card.style.opacity = "0";
+        return;
+      }
+      var o = (gone - dists[i]) / (gone - solid);
       o = o < 0 ? 0 : o > 1 ? 1 : o;
       o = o * o * (3 - 2 * o);
       card.style.opacity = o.toFixed(3);
