@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Assam tea leaves and a tea tin">
+  <circle cx="100" cy="96" r="74" fill="#E7A63C"/>
+  <ellipse cx="100" cy="168" rx="58" ry="7" fill="#0B3B3A" opacity=".14"/>
+  <g stroke="#0B3B3A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- tea tin -->
+    <rect x="118" y="104" width="58" height="64" rx="7" fill="#C0242C"/>
+    <rect x="118" y="122" width="58" height="16" fill="#F7EAD3" stroke="none"/>
+    <ellipse cx="147" cy="104" rx="29" ry="8" fill="#EFDCBC"/>
+    <ellipse cx="147" cy="102" rx="16" ry="4" fill="#0B3B3A" stroke="none" opacity=".35"/>
+    <!-- leaves -->
+    <path d="M62 152 C40 128 44 88 78 62 C96 92 92 130 62 152 Z" fill="#3E7A57"/>
+    <path d="M64 146 C66 118 72 92 80 70" fill="none" stroke="#F7EAD3" stroke-width="3.5" opacity=".7"/>
+    <path d="M96 150 C84 118 96 82 126 66 C138 100 128 138 96 150 Z" fill="#3E7A57"/>
+    <path d="M101 143 C104 116 112 90 122 74" fill="none" stroke="#F7EAD3" stroke-width="3.5" opacity=".7"/>
+    <path d="M52 158 C34 146 30 122 40 102 C60 108 70 132 52 158 Z" fill="#3E7A57"/>
+    <path d="M56 152 C48 138 44 124 44 110" fill="none" stroke="#F7EAD3" stroke-width="3" opacity=".7"/>
+    <!-- stem -->
+    <path d="M58 160 q26 10 52 4" fill="none" stroke-width="4.5"/>
+  </g>
+</svg>
