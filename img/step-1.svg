@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" width="480" height="400" role="img" aria-label="A pan of tea boiling hard on a stove">
+  <circle cx="240" cy="186" r="154" fill="#F7EAD3"/>
+  <circle cx="240" cy="182" r="140" fill="#E7A63C"/>
+  <ellipse cx="240" cy="352" rx="146" ry="9" fill="#0B3B3A" opacity=".14"/>
+  <g stroke="#0B3B3A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- steam -->
+    <path d="M198 132 q-15 -17 0 -34 q15 -17 0 -32" fill="none" stroke-width="4.5" opacity=".85"/>
+    <path d="M244 118 q-15 -18 0 -36 q15 -18 0 -32" fill="none" stroke-width="4.5" opacity=".85"/>
+    <path d="M290 132 q-15 -17 0 -34 q15 -17 0 -32" fill="none" stroke-width="4.5" opacity=".85"/>
+
+    <!-- stove -->
+    <rect x="152" y="296" width="176" height="48" rx="7" fill="#0B3B3A"/>
+    <circle cx="196" cy="322" r="7" fill="#E7A63C" stroke="none"/>
+    <circle cx="284" cy="322" r="7" fill="#E7A63C" stroke="none"/>
+
+    <!-- flames in the gap under the pan -->
+
+    <!-- pan -->
+    <path d="M124 206 L158 284 H322 L356 206" fill="#EFDCBC"/>
+    <ellipse cx="240" cy="206" rx="116" ry="21" fill="#EFDCBC"/>
+    <ellipse cx="240" cy="207" rx="98" ry="15" fill="#E7A63C"/>
+    <ellipse cx="240" cy="209" rx="80" ry="10" fill="#C0242C" stroke="none" opacity=".5"/>
+    <ellipse cx="240" cy="206" rx="116" ry="21" fill="none"/>
+    <circle cx="204" cy="205" r="7" fill="#F7EAD3" stroke-width="3.5"/>
+    <circle cx="248" cy="211" r="5" fill="#F7EAD3" stroke-width="3"/>
+    <circle cx="282" cy="203" r="6" fill="#F7EAD3" stroke-width="3"/>
+
+    <!-- handles -->
+    <path d="M124 212 q-28 2 -28 18 q0 16 28 18" fill="none" stroke-width="8"/>
+    <path d="M356 212 q28 2 28 18 q0 16 -28 18" fill="none" stroke-width="8"/>
+
+    <!-- flames licking the base of the pan -->
+    <path d="M186 300 q-11 -16 3 -27 q2 12 9 15 q-1 -15 8 -20 q5 18 6 32 z" fill="#C0242C"/>
+    <path d="M232 302 q-11 -16 3 -27 q2 12 9 15 q-1 -15 8 -20 q5 18 6 32 z" fill="#E7A63C"/>
+    <path d="M278 300 q-11 -16 3 -27 q2 12 9 15 q-1 -15 8 -20 q5 18 6 32 z" fill="#C0242C"/>
+  </g>
+</svg>
