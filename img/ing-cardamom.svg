@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Green cardamom pods">
+  <circle cx="100" cy="100" r="74" fill="#E7A63C"/>
+  <ellipse cx="100" cy="174" rx="46" ry="6" fill="#0B3B3A" opacity=".14"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(100 152)">
+      <!-- back pods, each with a cream halo so they read as separate pods -->
+      <g transform="rotate(-38) translate(-6 0)">
+        <path d="M0 4 C22 -12 24 -56 0 -78 C-24 -56 -22 -12 0 4 Z" fill="#3E7A57" stroke="#F7EAD3" stroke-width="10"/>
+        <path d="M0 4 C22 -12 24 -56 0 -78 C-24 -56 -22 -12 0 4 Z" fill="#3E7A57" stroke="#0B3B3A" stroke-width="4"/>
+        <path d="M0 -6 V-68" stroke="#F7EAD3" stroke-width="3.5" opacity=".55" fill="none"/>
+      </g>
+      <g transform="rotate(38) translate(6 0)">
+        <path d="M0 4 C22 -12 24 -56 0 -78 C-24 -56 -22 -12 0 4 Z" fill="#3E7A57" stroke="#F7EAD3" stroke-width="10"/>
+        <path d="M0 4 C22 -12 24 -56 0 -78 C-24 -56 -22 -12 0 4 Z" fill="#3E7A57" stroke="#0B3B3A" stroke-width="4"/>
+        <path d="M0 -6 V-68" stroke="#F7EAD3" stroke-width="3.5" opacity=".55" fill="none"/>
+      </g>
+      <!-- front pod -->
+      <g transform="translate(0 -8)">
+        <path d="M0 8 C23 -10 25 -58 0 -84 C-25 -58 -23 -10 0 8 Z" fill="#3E7A57" stroke="#F7EAD3" stroke-width="10"/>
+        <path d="M0 8 C23 -10 25 -58 0 -84 C-25 -58 -23 -10 0 8 Z" fill="#3E7A57" stroke="#0B3B3A" stroke-width="4"/>
+        <path d="M0 0 V-78" stroke="#F7EAD3" stroke-width="3.5" opacity=".55" fill="none"/>
+        <path d="M0 -84 q-4 -9 4 -14" fill="none" stroke="#0B3B3A" stroke-width="4"/>
+      </g>
+    </g>
+  </g>
+</svg>
