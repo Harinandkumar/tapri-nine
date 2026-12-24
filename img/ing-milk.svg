@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="A milk can with a drop of milk">
+  <circle cx="100" cy="100" r="74" fill="#E7A63C"/>
+  <ellipse cx="100" cy="172" rx="54" ry="7" fill="#0B3B3A" opacity=".14"/>
+  <g stroke="#0B3B3A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- falling drop -->
+    <path d="M100 36 q10 14 10 22 a10 10 0 0 1 -20 0 q0 -8 10 -22 z" fill="#FFF6E4"/>
+    <!-- can body -->
+    <path d="M62 100 h76 l-8 58 q-2 12 -30 12 q-28 0 -30 -12 z" fill="#EFDCBC"/>
+    <path d="M70 122 h60" stroke="#0B3B3A" stroke-width="3" opacity=".25"/>
+    <path d="M74 144 h52" stroke="#0B3B3A" stroke-width="3" opacity=".25"/>
+    <!-- neck and lid -->
+    <path d="M82 100 v-14 h36 v14" fill="#EFDCBC"/>
+    <ellipse cx="100" cy="86" rx="26" ry="8" fill="#F7EAD3"/>
+    <ellipse cx="100" cy="84" rx="13" ry="4" fill="#FFF6E4"/>
+    <!-- handle -->
+    <path d="M138 110 q22 10 14 34 q-4 14 -18 16" fill="none" stroke-width="6"/>
+  </g>
+</svg>
